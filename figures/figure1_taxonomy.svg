@@ -1,0 +1,72 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 545" width="960" height="545" style="background:#ffffff; font-family:DejaVu Sans, Segoe UI, Helvetica, Arial, sans-serif;">
+  <!-- Title & Subtitle -->
+  <text x="480" y="34" text-anchor="middle" font-size="19" font-weight="700" fill="#0f172a">Figure 1: Taxonomy of Data-Constrained Language Model Regimes</text>
+  <text x="480" y="56" text-anchor="middle" font-size="12.5" fill="#475569">Orthogonal 2×2 factorial classification by Human Data Retention Policy (rows) and Verification Control (columns)</text>
+
+  <!-- Column Headers (X-Axis) -->
+  <text x="565" y="84" text-anchor="middle" font-size="12" font-weight="700" fill="#334155">DATA EXPANSION QUALITY / VERIFICATION CONTROL</text>
+  <rect x="210" y="94" width="350" height="38" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="385" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Verified / Grounded Expansion</text>
+
+  <rect x="572" y="94" width="350" height="38" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1.2" />
+  <text x="747" y="118" text-anchor="middle" font-size="13.5" font-weight="700" fill="#0f172a">Uncurated / Unfiltered Expansion</text>
+
+  <!-- Row Axis Title (Y-Axis) -->
+  <g transform="translate(30, 330)">
+    <text x="0" y="0" text-anchor="middle" font-size="12" font-weight="700" fill="#334155" transform="rotate(-90)">HUMAN DATA RETENTION POLICY</text>
+  </g>
+
+  <!-- Row 1 Header: Human Anchor Preserved -->
+  <rect x="54" y="144" width="144" height="176" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="126" y="212" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Human Anchor</text>
+  <text x="126" y="230" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Preserved</text>
+  <text x="126" y="254" text-anchor="middle" font-size="10.5" fill="#475569">Real human corpus</text>
+  <text x="126" y="269" text-anchor="middle" font-size="10.5" fill="#475569">retained in pool</text>
+
+  <!-- Row 2 Header: Human Anchor Replaced -->
+  <rect x="54" y="334" width="144" height="176" rx="6" fill="#e2e8f0" stroke="#94a3b8" stroke-width="1.2" />
+  <text x="126" y="402" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Human Anchor</text>
+  <text x="126" y="420" text-anchor="middle" font-size="13" font-weight="700" fill="#0f172a">Replaced</text>
+  <text x="126" y="444" text-anchor="middle" font-size="10.5" fill="#475569">Real human corpus</text>
+  <text x="126" y="459" text-anchor="middle" font-size="10.5" fill="#475569">discarded / replaced</text>
+
+  <!-- Q1 (Top Left): Human Anchor Preserved + Verified/Grounded -->
+  <rect x="210" y="144" width="350" height="176" rx="8" fill="#f0fdf4" stroke="#4ade80" stroke-width="1.8" />
+  <text x="224" y="170" font-size="13.5" font-weight="700" fill="#15803d">Q1: Grounded / Verified Accumulation</text>
+  <text x="224" y="189" font-size="11" font-weight="600" fill="#166534">Hoffmann et al. (2022); Muennighoff et al. (2023)</text>
+  <text x="224" y="213" font-size="10.8" fill="#1e293b">• Fresh scaling, code mixing, or verified accumulation.</text>
+  <text x="224" y="232" font-size="10.8" fill="#1e293b">• Bounded perplexity (2.50) &amp; high accuracy (93.2%).</text>
+  <text x="224" y="251" font-size="10.8" fill="#1e293b">• Caveat (Q1*): Naive filtering trims rare tails unless</text>
+  <text x="224" y="267" font-size="10.8" fill="#1e293b">  paired with diversity-balanced sampling.</text>
+  <text x="224" y="290" font-size="10.5" font-style="italic" fill="#15803d">Tested in Exp. 1 (Fresh) &amp; Exp. 2 (Verified Accum.)</text>
+
+  <!-- Q2 (Top Right): Human Anchor Preserved + Uncurated Expansion -->
+  <rect x="572" y="144" width="350" height="176" rx="8" fill="#eff6ff" stroke="#60a5fa" stroke-width="1.8" />
+  <text x="586" y="170" font-size="13.5" font-weight="700" fill="#1d4ed8">Q2: Bounded Degradation / Plateau</text>
+  <text x="586" y="188" font-size="10.8" font-weight="600" fill="#1e40af">Muennighoff et al. (2023); Gerstgrasser et al. (2024);</text>
+  <text x="586" y="203" font-size="10.8" font-weight="600" fill="#1e40af">Dohmatob et al. (2025)</text>
+  <text x="586" y="226" font-size="10.8" fill="#1e293b">• High-epoch repetition or raw synthetic accumulation.</text>
+  <text x="586" y="245" font-size="10.8" fill="#1e293b">• Human anchor prevents unbounded divergence.</text>
+  <text x="586" y="264" font-size="10.8" fill="#1e293b">• Hits memorization plateau / error ceiling.</text>
+  <text x="586" y="290" font-size="10.5" font-style="italic" fill="#1d4ed8">Tested in Exp. 1 (Repetition) &amp; Exp. 2 (Raw Accum.)</text>
+
+  <!-- Q3 (Bottom Left): Human Anchor Replaced + Verified/Grounded -->
+  <rect x="210" y="334" width="350" height="176" rx="8" fill="#fefce8" stroke="#facc15" stroke-width="1.8" />
+  <text x="224" y="360" font-size="13.5" font-weight="700" fill="#a16207">Q3: Verified Replacement (Narrow Mode)</text>
+  <text x="224" y="379" font-size="11" font-weight="600" fill="#854d0e">Eldan &amp; Li (2023); Pure Filtered Synthetic</text>
+  <text x="224" y="403" font-size="10.8" fill="#1e293b">• Verified synthetic corpora without human retention.</text>
+  <text x="224" y="422" font-size="10.8" fill="#1e293b">• Maintains high factual validity inside verifier rules.</text>
+  <text x="224" y="441" font-size="10.8" fill="#1e293b">• Severe tail-diversity loss &amp; rising full-distribution</text>
+  <text x="224" y="457" font-size="10.8" fill="#1e293b">  perplexity as unanchored errors narrow coverage.</text>
+  <text x="224" y="482" font-size="10.5" font-style="italic" fill="#a16207">Tested in Exp. 2 (Verified Replacement)</text>
+
+  <!-- Q4 (Bottom Right): Human Anchor Replaced + Uncurated Expansion -->
+  <rect x="572" y="334" width="350" height="176" rx="8" fill="#fef2f2" stroke="#f87171" stroke-width="1.8" />
+  <text x="586" y="360" font-size="13.5" font-weight="700" fill="#b91c1c">Q4: Unbounded Divergence (Collapse)</text>
+  <text x="586" y="379" font-size="11" font-weight="600" fill="#991b1b">Shumailov et al. (2024)</text>
+  <text x="586" y="403" font-size="10.8" fill="#1e293b">• Pure recursive replacement on uncurated AI text</text>
+  <text x="586" y="419" font-size="10.8" fill="#1e293b">  ("Curse of Recursion").</text>
+  <text x="586" y="440" font-size="10.8" fill="#1e293b">• Rare tails erode sharply; errors compound until</text>
+  <text x="586" y="456" font-size="10.8" fill="#1e293b">  both factual validity and perplexity collapse.</text>
+  <text x="586" y="482" font-size="10.5" font-style="italic" fill="#b91c1c">Tested in Exp. 2 (Synthetic Replacement)</text>
+</svg>

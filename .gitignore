@@ -1,0 +1,29 @@
+# Python / Environment artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+.pytest_cache/
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Local AI assistant / scratch / helper scripts (do not publish)
+AGENTS.md
+scratch/
+launch_chrome_debug.*
+start_chrome_debug.*
+theme.txt
+
+# Local course materials, downloaded papers & personal screenshots
+*.pdf
+dates.png
+evaluatiion.png
+Screenshot*.png
+/figure1_taxonomy.png
