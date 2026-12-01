@@ -25,6 +25,7 @@ This repository contains the complete reproducibility package, pure-NumPy experi
 ├── manuscript.md                      # Complete manuscript source
 ├── glossary.md                        # Companion terminology glossary
 ├── references.bib                     # Verified BibTeX bibliography (9 primary sources)
+├── Dinmukhamed_Zamish-CV (1).pdf      #The Research Paper itself in .pdf format
 ├── figures/
 │   ├── figure1_taxonomy.png / .svg    # Orthogonal 2×2 conceptual taxonomy
 │   ├── figure2_repetition_empirical.png
